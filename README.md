@@ -1,7 +1,9 @@
 # StudyBuddy
 
 
-https://github.com/user-attachments/assets/73d96176-47a1-4a92-a37e-5ad16ae01acc
+![StudyBuddy demo](assets/demo.gif)
+
+[Watch the demo video (MP4)](assets/demo.mp4)
 
 
 A study planner for students, built with a Django REST API backend and a React (Create React App) frontend. Plan coursework by class, see what is due today, break big tasks into steps, and log focused study time.
